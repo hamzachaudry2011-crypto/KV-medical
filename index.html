@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f8f5">
+  <meta name="description" content="KV Medical Dermatology. Learn about the clinic and get in touch for appointment information.">
+  <title>KV Medical | Dermatology</title>
+  <style>
+    :root{--ink:#1d302b;--muted:#65736d;--green:#315c4d;--green2:#e6eee8;--cream:#f7f8f5;--line:#e3e9e4;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1160px,calc(100% - 48px));margin:auto}
+    header{height:82px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);background:#ffffffeb;position:sticky;top:0;z-index:5;backdrop-filter:blur(12px)}
+    .brand{display:flex;align-items:center;gap:12px;font-weight:750;letter-spacing:.04em}.mark{width:38px;height:38px;border:1.5px solid var(--green);border-radius:50%;display:grid;place-items:center;color:var(--green);font-family:Georgia,serif;font-size:20px}
+    nav{display:flex;gap:30px;color:#53645c;font-size:14px}nav a:hover{color:var(--green)}.nav-cta,.btn{background:var(--green);color:white;padding:12px 19px;border-radius:5px;font-size:14px;font-weight:650;display:inline-flex;align-items:center;justify-content:center;transition:.2s}.nav-cta:hover,.btn:hover{background:#244638;transform:translateY(-1px)}
+    .hero{padding:88px 0 78px;display:grid;grid-template-columns:1.05fr .95fr;gap:64px;align-items:center}.eyebrow{font-size:12px;letter-spacing:.19em;text-transform:uppercase;color:var(--green);font-weight:750}
+    h1,h2,h3,p{margin-top:0}h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(48px,6vw,76px);line-height:1.04;letter-spacing:-.045em;font-weight:500;margin:18px 0 22px;max-width:650px}
+    .hero p{font-size:18px;line-height:1.8;color:var(--muted);max-width:510px;margin-bottom:30px}.hero-actions{display:flex;gap:13px;flex-wrap:wrap}.btn.secondary{background:transparent;color:var(--green);border:1px solid #b9c9bf}.visual{height:490px;border-radius:48% 48% 7px 7px;overflow:hidden;background:linear-gradient(145deg,#dce8df,#b9cfc1);position:relative}
+    .visual img{width:100%;height:100%;object-fit:cover;display:block}.visual-note{position:absolute;bottom:20px;left:20px;background:#fffefaed;padding:15px 18px;border-radius:4px;font-family:Georgia,serif;font-size:17px}
+    .trust{background:var(--green);color:white;padding:22px 0}.trust-inner{display:flex;justify-content:space-between;gap:24px;align-items:center}.trust strong{font-family:Georgia,serif;font-size:22px;font-weight:500}.trust span{font-size:13px;color:#d8e5dc}
+    section{padding:88px 0}.section-head{max-width:650px;margin-bottom:38px}.section-head h2{font-family:Georgia,serif;font-size:clamp(34px,4vw,49px);font-weight:500;line-height:1.12;letter-spacing:-.025em;margin:12px 0}.section-head p{color:var(--muted);font-size:16px}
+    .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:white;border:1px solid var(--line);padding:28px;min-height:215px}.card .num{font-size:12px;color:var(--green);letter-spacing:.12em}.card h3{font-family:Georgia,serif;font-size:24px;font-weight:500;margin:28px 0 10px}.card p{color:var(--muted);font-size:14px;margin:0}
+    .about{background:#edf2ed}.about-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:80px;align-items:center}.about-art{height:390px;background:linear-gradient(145deg,#d5e2d8,#b4c9ba);border-radius:4px;display:grid;place-items:center;color:#315c4d;font-family:Georgia,serif;font-size:94px}.about-copy h2{font-family:Georgia,serif;font-size:clamp(36px,4vw,50px);font-weight:500;line-height:1.12}.about-copy p{color:var(--muted);font-size:16px;line-height:1.85}
+    .contact{background:#fff}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px}.contact h2{font-family:Georgia,serif;font-size:48px;font-weight:500;line-height:1.1}.contact p{color:var(--muted)}.contact-panel{background:var(--cream);padding:30px;border:1px solid var(--line)}.contact-panel h3{font-family:Georgia,serif;font-size:25px;font-weight:500}.contact-panel p{font-size:14px}.contact-panel .btn{margin-top:8px}
+    footer{padding:28px 0;border-top:1px solid var(--line);font-size:13px;color:var(--muted)}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .notice{font-size:12px;color:#7c8982;margin-top:22px}
+    @media(max-width:800px){nav{display:none}.hero,.about-grid,.contact-grid{grid-template-columns:1fr;gap:35px}.hero{padding:60px 0}.visual{height:360px}.cards{grid-template-columns:1fr}.trust-inner{align-items:flex-start;flex-direction:column;gap:7px}section{padding:65px 0}.about-art{height:260px}}
+    @media(max-width:460px){.wrap{width:min(100% - 32px,1160px)}header{height:70px}.nav-cta{padding:10px 12px}.hero p{font-size:16px}.visual{height:300px}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap" style="display:flex;align-items:center;justify-content:space-between">
+      <a class="brand" href="#" aria-label="KV Medical home"><span class="mark">K</span><span>KV MEDICAL</span></a>
+      <nav aria-label="Main navigation"><a href="#about">About</a><a href="#care">Dermatology</a><a href="#contact">Contact</a></nav>
+      <a class="nav-cta" href="#contact">Contact the clinic</a>
+    </div>
+  </header>
+  <main>
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">KV Medical · Dermatology</div>
+        <h1>Thoughtful care for healthy skin.</h1>
+        <p>A welcoming place to learn about dermatology care and connect with the KV Medical team.</p>
+        <div class="hero-actions"><a class="btn" href="#contact">Get in touch</a><a class="btn secondary" href="#care">Explore dermatology</a></div>
+      </div>
+      <div class="visual">
+        <img src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=1100&q=85" alt="Calm, bright clinical skincare setting">
+        <div class="visual-note">Care that puts people first</div>
+      </div>
+    </div>
+    <div class="trust"><div class="wrap trust-inner"><strong>KV Medical</strong><span>Dermatology · Patient-focused information · Professional care</span></div></div>
+    <section id="care">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">Dermatology</div><h2>Skin health, approached with care.</h2><p>Dermatology focuses on the health of the skin, hair and nails. Contact the clinic to confirm which services are currently available and whether they are right for your needs.</p></div>
+        <div class="cards">
+          <article class="card"><div class="num">01 / SKIN</div><h3>Skin health</h3><p>Information and clinical care related to common skin concerns. Contact the clinic for details about available assessments.</p></article>
+          <article class="card"><div class="num">02 / HAIR</div><h3>Hair concerns</h3><p>Dermatology can address a range of hair and scalp concerns. Ask the clinic about its services and referral process.</p></article>
+          <article class="card"><div class="num">03 / NAILS</div><h3>Nail concerns</h3><p>Learn about dermatological assessment of nail conditions and how to find the appropriate care.</p></article>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="about">
+      <div class="wrap about-grid">
+        <div class="about-art" aria-hidden="true">KV</div>
+        <div class="about-copy"><div class="eyebrow">About KV Medical</div><h2>A clear, comfortable experience starts with good information.</h2><p>KV Medical is presented here as a dermatology practice. We are preparing this website so patients can learn about the clinic, understand how to get in touch and find the information they need before an appointment.</p><p>Clinic-specific details, practitioner credentials, accepted referrals and available treatments will be added once confirmed by the clinic.</p></div>
+      </div>
+    </section>
+    <section class="contact" id="contact">
+      <div class="wrap contact-grid">
+        <div><div class="eyebrow">Contact</div><h2>Connect with KV Medical.</h2><p>For appointment availability, referrals, clinic hours and service information, please contact the clinic directly using its confirmed contact details.</p></div>
+        <div class="contact-panel"><h3>Appointment information</h3><p>Clinic phone number, email, address and booking link will be added here after confirmation.</p><a class="btn" href="mailto:">Email the clinic</a><p class="notice">The contact link is a placeholder and must be updated before this website is published for patients.</p></div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap footer-inner"><span>© <span id="year"></span> KV Medical. All rights reserved.</span><span>Dermatology</span></div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
